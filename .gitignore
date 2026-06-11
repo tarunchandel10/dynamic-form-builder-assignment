@@ -1,0 +1,7 @@
+.env
+/node_modules
+/vendor
+/storage/*.key
+/public/hot
+/public/storage
+/public/.htaccess
