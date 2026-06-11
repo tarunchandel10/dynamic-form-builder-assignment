@@ -122,18 +122,15 @@ Fields can be reordered using the move handle provided on each field card.
 
 As specified in the assignment instructions:
 
-```bash
 composer upgrade
 php artisan serve
-```
 
 Open the application at:
 
-```text
 http://127.0.0.1:8000
-```
+Environment Configuration
 
----
+A preconfigured .env file is included in the repository for assignment evaluation purposes, allowing the application to run without additional environment setup steps.
 
 ## Sample JSON Output
 
